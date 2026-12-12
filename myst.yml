@@ -1,0 +1,17 @@
+version: 1
+project:
+  title: 量潮语用工程参考
+  description: 量潮语用工程参考 - 领域参考资料与文献索引
+  keywords: [量潮, 语用工程, 参考]
+  authors:
+    - name: 量潮科技
+  license: CC-BY-4.0
+  toc:
+    - file: README.md
+    - title: 通用
+      children:
+        - file: default/defensive-pragmatics.md
+site:
+  template: book-theme
+  options:
+    folders: true
